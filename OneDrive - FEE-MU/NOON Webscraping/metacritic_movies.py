@@ -63,7 +63,7 @@ def safe_get(session, url, retries=3):
             time.sleep(3 + attempt * 2)
 
 
-def get_movie_links_from_browse(session, browse_url, limit=30):
+def get_movie_links_from_browse(session, browse_url, limit=20):
     r = safe_get(session, browse_url)
     soup = BeautifulSoup(r.text, "html.parser")
 
